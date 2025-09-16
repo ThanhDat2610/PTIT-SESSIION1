@@ -1,0 +1,8 @@
+quy ước binary 
+bit chỉ hiển thị 1, 0
+byte = 8 bit chứa 256 kí tự
+Kilobyte(KB) bằng 1024 Byte
+Megabyte bằng 1024 Kilobyte
+Gigabyte bằng 1024 Megabyte
+Terabyte bằng 1024 Gigabyte
+
